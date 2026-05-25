@@ -1,0 +1,6 @@
+category,avg_weekly_demand,avg_lead_time_weeks,safety_stock_units,reorder_point_units,recommended_order_qty
+bed_bath_table,163.0,1.8,350,648,652
+health_beauty,196.5,1.7,431,767,786
+sports_leisure,122.5,1.7,261,474,490
+computers_accessories,80.2,1.9,177,329,321
+furniture_decor,90.5,1.8,208,375,362

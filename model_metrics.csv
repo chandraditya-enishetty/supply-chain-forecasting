@@ -1,0 +1,9 @@
+category,model,mape,rmse
+bed_bath_table,Prophet,1.7444,63.31
+health_beauty,Prophet,1.7115,74.81
+sports_leisure,Prophet,1.1138,42.01
+computers_accessories,Prophet,1.8886,35.05
+furniture_decor,Prophet,6.0003,38.33
+bed_bath_table,SARIMA,1.8321,63.61
+health_beauty,SARIMA,1.6975,73.13
+sports_leisure,SARIMA,1.0229,40.27
