@@ -40,7 +40,7 @@ This project analyses 108,652 delivered orders from the Brazilian Olist e-commer
 
 ## Live app
 
-> **Streamlit app:** [Add your Streamlit URL here after deployment]
+> **Streamlit app:** [https://supply-chain-forecasting-865ggcdsvuhytj5f266jjw.streamlit.app/]
 
 The interactive app has three pages:
 
